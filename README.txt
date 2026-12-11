@@ -1,6 +1,11 @@
 ZEESHA HENNA + NOOR — app prototype
 ===================================
 
+LIVE LINK (installs on a phone)
+  https://mbasha661.github.io/zeesha-henna/
+  Open it in Chrome on Android, tap Install (or menu -> Install app).
+  On iPhone Safari: Share -> Add to Home Screen.
+
 HOW TO OPEN
   Double-click index.html. It runs in the browser with no server and no internet
   (all art is inline SVG, no image files). On a phone, send the file over WhatsApp
@@ -30,8 +35,10 @@ FILES
   zeesha-app-single.html   same app as one self-contained file, easiest to share
   manifest.webmanifest     app name, colours, icons (for install)
   sw.js                    offline cache
-  icons/                   app icons 192 and 512
   README.txt               this file
+
+  The app icons are embedded inside manifest.webmanifest, so there are no
+  separate image files to keep track of.
 
 DEMO DATA — REPLACE BEFORE GOING LIVE
   * Zeesha Henna prices (cones, brushes, containers, combos) and all Noor prices
